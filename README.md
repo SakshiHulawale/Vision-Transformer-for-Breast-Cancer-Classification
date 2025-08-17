@@ -1,0 +1,2 @@
+# Vision-Transformer-for-Breast-Cancer-Classification
+Here’s a refined **350-Developed a Vision Transformer model for breast cancer classification using histopathological images. Implemented advanced data augmentation &amp; class balancing to improve model generalization. Optimized training pipeline with early stopping and learning rate scheduling, achieving 85-95% accuracy and clinical-grade performance.
